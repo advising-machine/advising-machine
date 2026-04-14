@@ -27,10 +27,10 @@ from .utilities import new_plato_text
                 type=click.Path(exists=True))
 def run(provider_api_key, github_token, debug, interactive, filenames):
     """
-    $ text | name-of-the-machine                        # Accepts text from the pipe
-    $ echo "...<text>..." | name-of-the-machine         #
+    $ text | advising-machine                        # Accepts text from the pipe
+    $ echo "...<text>..." | advising-machine         #
 
-    $ name-of-the-machine multilogue.txt new_turn.txt    # ...or files.
+    $ advising-machine multilogue.txt new_turn.txt    # ...or files.
     """
     config = Config()
     
